@@ -8,7 +8,7 @@ import { ConfigManager } from './config/ConfigManager.js';
 import { Persistence, PersistenceKind } from './config/Persistence.js';
 import { AxiosRequestConfig } from "axios";
 import { GraphQLClient, ClientError } from 'graphql-request';
-import { AuthDomain, CatalogDomain, AccountingDomain, OrganizationDomain, UserDomain, BookingDomain, CommunicationDomain, ReviewDomain, FlowDomain, ReferralDomain, CapacityDomain } from './domains/index.js';
+import { AuthDomain, CatalogDomain, AccountingDomain, OrganizationDomain, UserDomain, BookingDomain, CommunicationDomain, ReviewDomain, FlowDomain, ReferralDomain, CapacityDomain, EditorialDomain } from './domains/index.js';
 import { LogIn, AppLogIn } from './types/auth/index.js';
 
 export class SMPClient {
@@ -30,6 +30,8 @@ export class SMPClient {
   public referral: ReferralDomain;
   /** Capacité des prestations (mu-command). */
   public capacity: CapacityDomain;
+  /** Calendrier éditorial : réservé aux serveurs (en-tête `x-smp-internal-secret`). */
+  public editorial: EditorialDomain;
 
   private loggedUser?: LogIn;
   private loggedApp?: AppLogIn;
@@ -52,6 +54,7 @@ export class SMPClient {
     this.flow = new FlowDomain(this.httpApiClient);
     this.referral = new ReferralDomain(this.httpApiClient);
     this.capacity = new CapacityDomain(this.httpApiClient);
+    this.editorial = new EditorialDomain(this.httpApiClient);
 
 
     this.authTokenManager = new AuthTokenManager(this.configManager, this.httpApiClient);

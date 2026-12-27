@@ -74,3 +74,11 @@ export type {
   AdminRankedEntry,
   AdminStatusCount,
 } from './domains/auth/AdminAnalyticsController.js';
+
+// ==========================================
+// CALENDRIER ÉDITORIAL — contrat partagé (statuts, règles) et opérations
+// ==========================================
+// Recopié depuis libs/shared/editorial du monorepo par scripts/sync-editorial.sh. Un espace de noms :
+// plusieurs utilitaires (dates, types de fichier) ont des noms trop généraux pour la racine du SDK.
+export * as editorial from './editorial/editorial.generated.js';
+export type * from './editorial/operations.generated.js';

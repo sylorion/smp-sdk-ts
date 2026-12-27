@@ -9,3 +9,4 @@ export { ReviewDomain } from './review/index.js';
 export { FlowDomain } from './flow/index.js';
 export { ReferralDomain } from './referral/index.js';
 export { CapacityDomain } from './capacity/index.js';
+export { EditorialDomain } from './editorial/index.js';
