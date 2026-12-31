@@ -112,7 +112,7 @@ export const UNLIMITED = -1;
 export const PLAN_MATRIX: Record<PlanTier, PlanConfig> = {
   [PlanTier.STANDARD]: {
     maxOrganizations: 1,
-    maxServicesPerOrg: 1,
+    maxServicesPerOrg: 2,
     /**
      * NOMBRE TOTAL D'UTILISATEURS DE L'ORGANISATION, PROPRIÉTAIRE INCLUS.
      * Le propriétaire possède une ligne UserOrganization, il est donc compté :
@@ -148,7 +148,7 @@ export const PLAN_MATRIX: Record<PlanTier, PlanConfig> = {
   },
   [PlanTier.STARTER]: {
     maxOrganizations: 1,
-    maxServicesPerOrg: 3,
+    maxServicesPerOrg: 4,
     maxMembersPerOrg: 3,
     maxEstimatesPerMonth: 5,
     maxInvoicesPerMonth: 5,

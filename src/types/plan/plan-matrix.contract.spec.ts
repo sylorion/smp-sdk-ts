@@ -72,8 +72,8 @@ describe('SDK — décisions cohérentes avec le backend', () => {
   });
 
   it('applique les quotas Standard', () => {
-    expect(canPerformAction('standard', PlanAction.CREATE_SERVICE, 0).allowed).toBe(true);
-    expect(canPerformAction('standard', PlanAction.CREATE_SERVICE, 1).allowed).toBe(false);
+    expect(canPerformAction('standard', PlanAction.CREATE_SERVICE, 1).allowed).toBe(true);
+    expect(canPerformAction('standard', PlanAction.CREATE_SERVICE, 2).allowed).toBe(false);
     expect(canPerformAction('standard', PlanAction.CREATE_ESTIMATE, 1).allowed).toBe(true);
     expect(canPerformAction('standard', PlanAction.CREATE_ESTIMATE, 2).allowed).toBe(false);
     expect(canPerformAction('standard', PlanAction.CREATE_INVOICE, 1).allowed).toBe(false);

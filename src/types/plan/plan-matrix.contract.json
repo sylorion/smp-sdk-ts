@@ -98,7 +98,7 @@
   "matrix": {
     "standard": {
       "maxOrganizations": 1,
-      "maxServicesPerOrg": 1,
+      "maxServicesPerOrg": 2,
       "maxMembersPerOrg": 1,
       "maxEstimatesPerMonth": 2,
       "maxInvoicesPerMonth": 1,
@@ -129,7 +129,7 @@
     },
     "starter": {
       "maxOrganizations": 1,
-      "maxServicesPerOrg": 3,
+      "maxServicesPerOrg": 4,
       "maxMembersPerOrg": 3,
       "maxEstimatesPerMonth": 5,
       "maxInvoicesPerMonth": 5,
